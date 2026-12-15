@@ -43,6 +43,7 @@ cups
 cups-browsed
 cups-pk-helper
 debconf-i18n
+distrobox
 # For NetworkManager connection sharing and podman DNS resolution
 dnsmasq-base
 e2fsprogs-l10n
