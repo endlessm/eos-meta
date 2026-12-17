@@ -208,6 +208,7 @@ runc
 rtkit
 sane-airscan
 simple-scan
+skopeo
 # For rootless podman
 slirp4netns
 smbclient
